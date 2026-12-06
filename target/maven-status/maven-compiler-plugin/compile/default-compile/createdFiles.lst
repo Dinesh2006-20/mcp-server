@@ -1,0 +1,9 @@
+com\assistant\mcp\McpServerApplication.class
+com\assistant\mcp\tools\WorkspaceTools.class
+com\assistant\mcp\tools\DeveloperTools.class
+com\assistant\mcp\config\McpToolConfig.class
+com\assistant\mcp\tools\WhatsappTools.class
+com\assistant\mcp\tools\CommandTools.class
+com\assistant\mcp\tools\UniversalDeveloperTools.class
+com\assistant\mcp\tools\UniversalBuildTools.class
+com\assistant\mcp\tools\GmailTools.class
